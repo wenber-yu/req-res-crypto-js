@@ -1,0 +1,55 @@
+{
+  "name": "@wenbo/req-res-crypto-js",
+  "version": "0.1.0",
+  "description": "Browser-side client for req-res-crypto protocol: anonymous AEAD encryption with X25519 ECDH + XChaCha20-Poly1305",
+  "license": "MIT",
+  "author": "wenbo",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./axios": {
+      "import": "./dist/axios.js",
+      "types": "./dist/axios.d.ts"
+    },
+    "./fetch": {
+      "import": "./dist/fetch.js",
+      "types": "./dist/fetch.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "libsodium-wrappers": "^0.7.15"
+  },
+  "peerDependencies": {
+    "axios": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "axios": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "axios": "^1.18.1",
+    "typescript": "^5.5.0"
+  },
+  "keywords": [
+    "encryption",
+    "xchacha20",
+    "poly1305",
+    "x25519",
+    "ecdhe",
+    "req-res-crypto",
+    "aead"
+  ]
+}
