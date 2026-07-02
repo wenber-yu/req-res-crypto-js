@@ -3,9 +3,9 @@
 req-res-crypto 协议的前端（浏览器）客户端，使用 X25519 ECDH + XChaCha20-Poly1305 AEAD 加密，与服务端 PHP 包配合使用。
 
 > **服务端配套**：
-> - [req-res-crypto-core](https://github.com/wilbur-yu/req-res-crypto-core) — 核心加解密库（零框架依赖）
-> - [req-res-crypto-hyperf](https://github.com/wilbur-yu/req-res-crypto-hyperf) — Hyperf 适配包
-> - [req-res-crypto-laravel](https://github.com/wilbur-yu/req-res-crypto-laravel) — Laravel 适配包
+> - [req-res-crypto-core](https://github.com/wenber-yu/req-res-crypto-core) — 核心加解密库（零框架依赖）
+> - [req-res-crypto-hyperf](https://github.com/wenber-yu/req-res-crypto-hyperf) — Hyperf 适配包
+> - [req-res-crypto-laravel](https://github.com/wenber-yu/req-res-crypto-laravel) — Laravel 适配包
 
 ## 特性
 
