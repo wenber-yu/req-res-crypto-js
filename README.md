@@ -1,4 +1,4 @@
-# @wenbo/req-res-crypto-js
+# @wenber-yu/req-res-crypto-js
 
 req-res-crypto 协议的前端（浏览器）客户端，使用 X25519 ECDH + XChaCha20-Poly1305 AEAD 加密，与服务端 PHP 包配合使用。
 
@@ -18,7 +18,7 @@ req-res-crypto 协议的前端（浏览器）客户端，使用 X25519 ECDH + XC
 ## 安装
 
 ```bash
-npm install @wenbo/req-res-crypto-js
+npm install @wenber-yu/req-res-crypto-js
 ```
 
 `libsodium-wrappers` 为运行时依赖，安装后需确保调用 `await sodium.ready`（SDK 内部自动处理）。
@@ -29,7 +29,7 @@ npm install @wenbo/req-res-crypto-js
 
 ```ts
 import axios from 'axios';
-import { createCryptoAxios } from '@wenbo/req-res-crypto-js/axios';
+import { createCryptoAxios } from '@wenber-yu/req-res-crypto-js/axios';
 
 const http = createCryptoAxios({
     axiosInstance: axios.create({ baseURL: 'https://api.example.com' }),
@@ -44,7 +44,7 @@ console.log(data); // 明文 JSON
 ### fetch 集成
 
 ```ts
-import { createCryptoFetch } from '@wenbo/req-res-crypto-js/fetch';
+import { createCryptoFetch } from '@wenber-yu/req-res-crypto-js/fetch';
 
 const http = createCryptoFetch({
     serverPublicKeyUrl: '/api/crypto/public-key',
@@ -57,7 +57,7 @@ console.log(res); // 明文 JSON
 ### 独立客户端（手动控制）
 
 ```ts
-import { createClient } from '@wenbo/req-res-crypto-js';
+import { createClient } from '@wenber-yu/req-res-crypto-js';
 
 const client = await createClient({
     serverPublicKey: 'a1b2c3...', // 64 hex 字符，X25519 公钥
