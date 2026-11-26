@@ -1,6 +1,6 @@
 {
   "name": "@wenbo/req-res-crypto-js",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Browser-side client for req-res-crypto protocol: anonymous AEAD encryption with X25519 ECDH + XChaCha20-Poly1305",
   "license": "MIT",
   "author": "wenbo",
@@ -26,7 +26,17 @@
   ],
   "scripts": {
     "build": "tsc",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:watch": "tsx --test --watch tests/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wenber-yu/req-res-crypto.git"
   },
   "dependencies": {
     "libsodium-wrappers": "^0.7.15"
@@ -41,6 +51,7 @@
   },
   "devDependencies": {
     "axios": "^1.18.1",
+    "tsx": "^4.22.5",
     "typescript": "^5.5.0"
   },
   "keywords": [
